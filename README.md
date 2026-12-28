@@ -1,11 +1,11 @@
-<p align="center"><a href="https://realdoy.github.io/"><img src="img/banner.webp" alt="Seek: Browse your way." width="100%"></a></p>
+<p align="center"><a href="https://seek.lu/"><img src="img/banner.webp" alt="Seek: Browse your way." width="100%"></a></p>
 
 <h3 align="center">Hi, I'm Realdoy. I make Seek: small apps that do one thing well.</h3>
 
 <p align="center">Everything is free. Most of it is open source.</p>
 
 <p align="center">
-  <a href="https://realdoy.github.io/"><b>Website</b></a> ·
+  <a href="https://seek.lu/"><b>Website</b></a> ·
   <a href="https://discord.gg/Snkk3RZRbJ"><b>Discord</b></a> ·
   <a href="https://www.youtube.com/@Seek_Browser"><b>YouTube</b></a> ·
   <a href="https://x.com/SeekBrowser"><b>X</b></a>
@@ -14,16 +14,16 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://realdoy.github.io/seek/"><img src="img/seek.png" alt="Seek Browser with its command bar open"></a>
+      <a href="https://seek.lu/seek/"><img src="img/seek.png" alt="Seek Browser with its command bar open"></a>
       <h3>Seek Browser</h3>
       <p>A small, quiet browser for Windows, Linux and Mac. Tabs on the side, the page on the right, and very little else.</p>
-      <p><a href="https://realdoy.github.io/seek/">Website</a> · <a href="https://github.com/Realdoy/seek">Code</a> · <a href="https://github.com/Realdoy/seek/releases/latest">Download</a></p>
+      <p><a href="https://seek.lu/seek/">Website</a> · <a href="https://github.com/Realdoy/seek">Code</a> · <a href="https://github.com/Realdoy/seek/releases/latest">Download</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://realdoy.github.io/seek-phone/"><img src="img/seek-phone.png" alt="Seek Phone: Claude calls you when it's done"></a>
+      <a href="https://seek.lu/seek-phone/"><img src="img/seek-phone.png" alt="Seek Phone: Claude calls you when it's done"></a>
       <h3>Seek Phone</h3>
       <p>Claude calls you when a task is done, and you can call Claude any time. Runs on your own server.</p>
-      <p><a href="https://realdoy.github.io/seek-phone/">Website</a> · <a href="https://github.com/Realdoy/seek-phone">Code</a></p>
+      <p><a href="https://seek.lu/seek-phone/">Website</a> · <a href="https://github.com/Realdoy/seek-phone">Code</a></p>
     </td>
   </tr>
   <tr>
@@ -43,5 +43,5 @@
 </table>
 
 <p align="center">
-  Like what we make? <a href="https://ko-fi.com/realdoy"><b>Buy us a coffee</b></a>, or <a href="https://realdoy.github.io/one-dollar/"><b>give $1 and get your own dot</b></a>.
+  Like what we make? <a href="https://ko-fi.com/realdoy"><b>Buy us a coffee</b></a>, or <a href="https://seek.lu/one-dollar/"><b>give $1 and get your own dot</b></a>.
 </p>
